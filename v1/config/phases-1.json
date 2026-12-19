@@ -1,0 +1,272 @@
+{
+ "version": 1,
+ "reviewed": "2026-12-07",
+ "note": "Windows describe surface temperatures that published sources associate with a phase. They do not establish that fish in a given lake are in that phase. Compiled on December 7, 2026 from state agency, university extension and peer-reviewed sources.",
+ "lenses": [
+  {
+   "id": "largemouth",
+   "title": "Largemouth bass",
+   "short": "Largemouth",
+   "phases": [
+    {
+     "id": "summer",
+     "title": "Summer pattern",
+     "min": 239,
+     "max": null,
+     "direction": "any",
+     "summary": "Sustained summer warmth. Bass seek water near 77 to 80°F where oxygen allows.",
+     "confidence": "moderate",
+     "source": {
+      "title": "Iowa Department of Natural Resources, Largemouth Bass",
+      "url": "https://www.iowadnr.gov/things-do/fishing/iowa-fish-species/largemouth-bass"
+     }
+    },
+    {
+     "id": "spawn",
+     "title": "Spawn possible",
+     "min": 167,
+     "max": 239,
+     "direction": "any",
+     "summary": "Surface temperatures in the range where agencies report nesting and egg laying. Local observation establishes the spawn.",
+     "confidence": "moderate",
+     "source": {
+      "title": "Wisconsin DNR, Largemouth Bass; US Fish and Wildlife Service",
+      "url": "https://dnr.wisconsin.gov/topic/Fishing/species/lmbass.html"
+     },
+     "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "id": "prespawn",
+     "title": "Pre-spawn staging",
+     "min": 128,
+     "max": 167,
+     "direction": "any",
+     "summary": "Bass move toward shallow water as it warms through this range.",
+     "confidence": "moderate",
+     "source": {
+      "title": "Iowa Department of Natural Resources, Largemouth Bass",
+      "url": "https://www.iowadnr.gov/things-do/fishing/iowa-fish-species/largemouth-bass"
+     },
+     "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "id": "early_prespawn",
+     "title": "Early pre-spawn",
+     "min": 100,
+     "max": 128,
+     "direction": "any",
+     "summary": "An angler convention for the first movement after winter. The biological cutoff is not established.",
+     "confidence": "low",
+     "source": {
+      "title": "Kevin VanDam, Guide to Fishing (angler convention)",
+      "url": "https://kevinvandam.com/guide-to-fishing/"
+     },
+     "months": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "id": "early_fall",
+     "title": "Fall movement",
+     "min": 156,
+     "max": 211,
+     "direction": "any",
+     "summary": "Cooling water below 70°F brings bass shallow again. Day length matters as well as temperature.",
+     "confidence": "moderate",
+     "source": {
+      "title": "Iowa Department of Natural Resources, Largemouth Bass",
+      "url": "https://www.iowadnr.gov/things-do/fishing/iowa-fish-species/largemouth-bass"
+     },
+     "months": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "id": "late_fall",
+     "title": "Late fall transition",
+     "min": 100,
+     "max": 156,
+     "direction": "any",
+     "summary": "Late-fall feeding before winter.",
+     "confidence": "moderate",
+     "source": {
+      "title": "Iowa Department of Natural Resources, Largemouth Bass",
+      "url": "https://www.iowadnr.gov/things-do/fishing/iowa-fish-species/largemouth-bass"
+     },
+     "months": [
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "id": "winter",
+     "title": "Winter, reduced activity",
+     "min": null,
+     "max": 100,
+     "direction": "any",
+     "summary": "Feeding is reduced below 50°F.",
+     "confidence": "moderate",
+     "source": {
+      "title": "Iowa Department of Natural Resources, Largemouth Bass",
+      "url": "https://www.iowadnr.gov/things-do/fishing/iowa-fish-species/largemouth-bass"
+     }
+    }
+   ]
+  },
+  {
+   "id": "smallmouth",
+   "title": "Smallmouth bass",
+   "short": "Smallmouth",
+   "phases": [
+    {
+     "id": "spawn",
+     "title": "Spawn possible",
+     "min": 144,
+     "max": 178,
+     "direction": "any",
+     "summary": "Surface temperatures in the range reported for smallmouth spawning in Lake Erie. Local observation establishes the spawn.",
+     "confidence": "moderate",
+     "source": {
+      "title": "NOAA, Lake Erie smallmouth bass reference",
+      "url": "https://repository.library.noaa.gov/view/noaa/40420/noaa_40420_DS1.pdf"
+     },
+     "months": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "id": "prespawn",
+     "title": "Pre-spawn staging",
+     "min": 89,
+     "max": 128,
+     "direction": "any",
+     "summary": "Smallmouth stage before the spawn as the water warms through this range.",
+     "confidence": "moderate",
+     "source": {
+      "title": "Iowa Department of Natural Resources, Smallmouth Bass",
+      "url": "https://www.iowadnr.gov/things-do/fishing/iowa-fish-species/smallmouth-bass"
+     },
+     "months": [
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "id": "winter",
+     "title": "Winter, deep water",
+     "min": null,
+     "max": 100,
+     "direction": "any",
+     "summary": "Smallmouth use deep water in the cold season.",
+     "confidence": "moderate",
+     "source": {
+      "title": "Suski and Ridgway, smallmouth bass winter movement, Lake Opeongo",
+      "url": "https://fishlab.nres.illinois.edu/wp-content/uploads/2025/05/Suski_Rigway_SMB_Movment.pdf"
+     }
+    }
+   ]
+  },
+  {
+   "id": "swim",
+   "title": "Swimming",
+   "short": "Swim",
+   "phases": [
+    {
+     "id": "very_cold",
+     "title": "Very cold water",
+     "min": null,
+     "max": 100,
+     "direction": "any",
+     "summary": "Immediate drowning risk on sudden immersion. Intense pain can impair the ability to act.",
+     "confidence": "high",
+     "source": {
+      "title": "National Center for Cold Water Safety, Water Temperature Safety Guide",
+      "url": "https://www.coldwatersafety.org/water-temperature-safety-guide"
+     }
+    },
+    {
+     "id": "cold",
+     "title": "Cold water",
+     "min": 100,
+     "max": 156,
+     "direction": "any",
+     "summary": "Immediate drowning risk on sudden immersion. Cold shock is strongest in this range for people not used to cold water.",
+     "confidence": "high",
+     "source": {
+      "title": "National Center for Cold Water Safety, Water Temperature Safety Guide",
+      "url": "https://www.coldwatersafety.org/water-temperature-safety-guide"
+     }
+    },
+    {
+     "id": "cool",
+     "title": "Cool water",
+     "min": 156,
+     "max": 211,
+     "direction": "any",
+     "summary": "Sudden immersion can make breathing hard to control. The effect grows as the water gets colder.",
+     "confidence": "high",
+     "source": {
+      "title": "National Center for Cold Water Safety, Water Temperature Safety Guide",
+      "url": "https://www.coldwatersafety.org/water-temperature-safety-guide"
+     }
+    },
+    {
+     "id": "comfortable",
+     "title": "Preferred by many swimmers",
+     "min": 211,
+     "max": 267,
+     "direction": "any",
+     "summary": "Many adult open-water swimmers prefer this range. Comfort varies, and sudden entry can still trigger gasping below about 77°F.",
+     "confidence": "moderate",
+     "source": {
+      "title": "U.S. Masters Swimming, Open Water Swimming 101; National Weather Service, Cold Water Hazards",
+      "url": "https://www.usms.org/fitness-and-training/guides/open-water-swimming-101"
+     }
+    },
+    {
+     "id": "warm",
+     "title": "Warm water",
+     "min": 267,
+     "max": null,
+     "direction": "any",
+     "summary": "Warmer than the range most adult open-water swimmers prefer for exercise.",
+     "confidence": "moderate",
+     "source": {
+      "title": "U.S. Masters Swimming, Open Water Swimming 101",
+      "url": "https://www.usms.org/fitness-and-training/guides/open-water-swimming-101"
+     }
+    }
+   ]
+  }
+ ]
+}
